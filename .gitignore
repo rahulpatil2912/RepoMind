@@ -1,0 +1,94 @@
+# ==========================================
+# Dependencies
+# ==========================================
+
+**/node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ==========================================
+# Next.js
+# ==========================================
+
+**/.next/
+**/out/
+
+# ==========================================
+# Production builds
+# ==========================================
+
+**/build/
+**/dist/
+
+# ==========================================
+# Spring Boot / Maven
+# ==========================================
+
+**/target/
+**/logs/
+*.log
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Spring Boot configuration containing secrets
+/backend/src/main/resources/application.properties
+/backend/src/main/resources/application-*.properties
+
+# ==========================================
+# Testing
+# ==========================================
+
+**/coverage/
+**/test-results/
+
+# ==========================================
+# Debug logs
+# ==========================================
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+*.pem
+
+# ==========================================
+# Vercel
+# ==========================================
+
+.vercel/
+
+# ==========================================
+# TypeScript
+# ==========================================
+
+*.tsbuildinfo
+next-env.d.ts
