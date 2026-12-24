@@ -3,6 +3,8 @@
 
 RepoMind is an AI-powered GitHub repository assistant that helps developers understand unfamiliar codebases through **Retrieval-Augmented Generation (RAG)**.
 
+**Live Demo:** [View RepoMind](https://repomind-blue.vercel.app)
+
 Connect a GitHub repository, let RepoMind index its source code, and ask questions about its architecture, implementation, and functionality. Get context-aware answers based on the actual repository code.
 
 ## ✨ Features
